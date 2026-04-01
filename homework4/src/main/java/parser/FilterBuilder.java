@@ -15,9 +15,11 @@ public class FilterBuilder {
     public String buildSuccessFilter(boolean success) {
         JsonObject query = new JsonObject();
         query.addProperty("success", success);
+        JsonObject options = new JsonObject();
+        options.addProperty("limit", 250);
         JsonObject body = new JsonObject();
         body.add("query", query);
-        body.add("options", new JsonObject());
+        body.add("options", options);
         return gson.toJson(body);
     }
 
@@ -29,9 +31,11 @@ public class FilterBuilder {
         dateRange.addProperty("$lte", toDateTime);
         JsonObject query = new JsonObject();
         query.add("date_utc", dateRange);
+        JsonObject options = new JsonObject();
+        options.addProperty("limit", 250);
         JsonObject body = new JsonObject();
         body.add("query", query);
-        body.add("options", new JsonObject());
+        body.add("options", options);
         return gson.toJson(body);
     }
 }
