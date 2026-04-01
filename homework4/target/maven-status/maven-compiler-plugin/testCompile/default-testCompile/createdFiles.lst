@@ -1,0 +1,8 @@
+client/HttpResponseTest.class
+parser/LaunchParserTest.class
+parser/FilterBuilderTest.class
+cache/FileStorageTest.class
+app/LaunchServiceTest$1.class
+model/LaunchParseTest.class
+app/LaunchServiceTest.class
+cache/CacheManagerTest.class

@@ -1,0 +1,16 @@
+model/Failure.class
+client/HttpResponse.class
+client/HttpClient.class
+cache/CacheEntry.class
+model/Core.class
+app/LaunchService.class
+cache/FileStorage.class
+parser/FilterBuilder.class
+model/Launch.class
+app/Menu.class
+cache/CacheMeta.class
+Main.class
+cache/CacheManager.class
+client/QueryResponse.class
+parser/LaunchParser.class
+cache/CacheRecord.class
