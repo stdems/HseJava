@@ -1,0 +1,13 @@
+{
+  "size": {"width": 1920, "height": 1080},
+  "iteration_count": 2500,
+  "output_path": "result.png",
+  "threads": 2,
+  "seed": 5,
+  "symmetry_level": 1,
+  "functions": [
+    {"name": "swirl", "weight": 1.0},
+    {"name": "horseshoe", "weight": 0.8}
+  ],
+  "affine_params": []
+}
